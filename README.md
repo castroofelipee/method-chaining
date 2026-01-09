@@ -3,7 +3,7 @@ Method chaining allow to call multiple methods on an object in a single, continu
 
 The mais benefit is makes the code cleaner, more readable and often easier to maintain.
 
-Example from `GeeksForGeeks`, but the full code is in `example.py`
+Example from `GeeksForGeeks`, but the full code with custom examples is in `example.py`
 
 ```python
   text = " hello, gfg! "
