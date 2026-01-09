@@ -13,4 +13,4 @@ Example from `GeeksForGeeks`, but the full code with custom examples is in `exam
 
 ### References
 - https://www.geeksforgeeks.org/python/method-chaining-in-python/
-- Python Crash Course, p.16
+- Python Crash Course, p.168
